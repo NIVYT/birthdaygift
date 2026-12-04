@@ -1,0 +1,12 @@
+/* Extracted inline page styles (kept inline in #main for React hydration parity) */
+
+html body { background: rgb(247, 240, 229); }
+
+@keyframes glassy-music-player-marquee {
+  0% { transform: translateX(0); }
+  10% { transform: translateX(0); }
+  90% { transform: translateX(-50%); }
+  100% { transform: translateX(-50%); }
+}
+
+[id^="birthday-sticker-"], [id^="birthday-sticker-"] * { box-shadow: none !important; text-shadow: none !important; } [id^="birthday-sticker-"] [style*="drop-shadow"] { filter: none !important; }

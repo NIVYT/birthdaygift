@@ -1,0 +1,4 @@
+# Copy this to .dev.vars ONLY if testing locally with `npx wrangler pages dev .`
+# In production, set these in Cloudflare Dashboard -> Pages -> Settings -> Variables and Secrets
+GIFT_PASSWORD=your-secret-passcode
+DOOM_ETERNAL_KEY=XXXXX-XXXXX-XXXXX-XXXXX-XXXXX
